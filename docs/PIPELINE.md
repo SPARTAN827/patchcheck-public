@@ -23,3 +23,5 @@ All paths below are under [evaluations/2026-11-03/source/](../evaluations/2026-1
 These files preserve the executed source. Several require the original working directories, source archives or model environment. Use [reproduce_analysis.py](../evaluations/2026-11-03/reproduce_analysis.py) for the portable saved-data replay.
 
 The [frozen protocol](../evaluations/2026-11-02/evidence/protocol-v3.frozen.json) records the planned procedure. The [reference provenance](../evaluations/2026-11-03/REFERENCE-PROVENANCE.md) describes the labels actually received.
+
+This pipeline is S1, not the later tester queue. See [the seven studies](STUDIES.md) for the revised prompt, routing rules and unfinished reserve-game comparison.

@@ -6,7 +6,11 @@ PatchCheck compares keyword retrieval (BM25), semantic retrieval, reciprocal-ran
 
 [Pipeline](docs/PIPELINE.md) · [Results](evaluations/2026-11-03/README.md) · [Run the analysis](evaluations/2026-11-03/REPRODUCTION.md)
 
-## Current results
+## Submitted paper: Which Player Reports Should Testers Read After a Game Patch?
+
+Evidence cutoff: December 1, 2026. [AI and label provenance](AI-USE.md) · [Seven-study results and limits](docs/STUDIES.md). Appendix C pins the public S1 replay to commit `f39ac761fc28882aa617f589288f53bb8b645964`. S2–S7 are summarized, not distributed as replay materials.
+
+## Historical 60-game comparison (S1)
 
 The November 3, 2026 experiment covers 60 games, 39,944 eligible statement-review pairs, and 1,215 distinct pairs in the returned results.
 
@@ -14,7 +18,7 @@ The November 3, 2026 experiment covers 60 games, 39,944 eligible statement-revie
 
 The context method returned 3 items and no items for 57 of 60 games. Its target yield exceeded RRF by 0.167 percentage points (paired sign-flip p = 1.0). These sparse results do not establish a performance advantage. The [reference labels](evaluations/2026-11-03/REFERENCE-PROVENANCE.md) support exploratory comparison, not independent validation or claims that a patch fixed an issue.
 
-Next steps are to inspect uncertain and empty-result cases, freeze one justified method change, and evaluate it on separate games with fresh judgments.
+At equal retrieval depth (top ten fused results), both methods found one target. The extra strict-filter target was at fused rank 16. Keep standard search available when the filter returns nothing. A player report warrants follow-up, not a conclusion that a fix failed.
 
 ## Run locally
 
