@@ -20,7 +20,7 @@ At equal retrieval depth (top ten fused results), both methods found one target.
 
 ## Run locally
 
-## Recalculate the seven studies
+### Recalculate the seven studies
 
 Download and extract the full repository. From the root run:
 
