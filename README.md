@@ -1,16 +1,22 @@
 # PatchCheck
 
-Find player reviews about the specific problems described in game-fix announcements.
+Which player reports should testers inspect after a game patch? PatchCheck ranks later Steam reviews against one official fix statement per game. The comparison separates what search retrieves from what a filter lets testers see.
 
-**[Rebuild the pipeline](pipeline/README.md)** · [Recalculate S1–S7](replay/README.md)
+**[Download the exact R6 snapshot](https://codeload.github.com/SPARTAN827/patchcheck-public/zip/808af333d8b7be309198ac9997b8a0c459d2f6c4)** · [Rebuild instructions](pipeline/README.md) · [Study guide](docs/STUDIES.md) · [AI and reference labels](AI-USE.md)
 
-Start with **python3 -B pipeline/run.py check** (standard library, complete download). Use **build** with the original review files and pinned models to run language screening and retrieval. Hosted judgments and human references remain fixed.
+## Start here: check the saved results
 
-PatchCheck compares keyword retrieval (BM25), semantic retrieval, reciprocal-rank fusion (RRF), and RRF with a context filter. It helps inspect whether reviews describe the same issue and whether that issue is still occurring.
+Extract the complete ZIP. Open a terminal in the directory that contains `pipeline/`. With CPython 3.12 or newer, run:
 
-[Pipeline](docs/PIPELINE.md) · [Results](evaluations/2026-11-03/README.md) · [Run the analysis](evaluations/2026-11-03/REPRODUCTION.md)
+    python3 -B pipeline/run.py check
 
-## Current results
+On Windows with the Python launcher, use `py -3.12 -B pipeline/run.py check`. No extra packages, credentials or network are required for this check. The final line should read:
+
+    PASS: saved records and projected selection only; no raw inputs or inference.
+
+To rebuild candidate pools and rankings, follow [build and verify](pipeline/README.md). This requires external review files, two Python environments and local models. Neither path regenerates human judgments or calls the hosted assessor. The [R6 source tree](https://github.com/SPARTAN827/patchcheck-public/tree/808af333d8b7be309198ac9997b8a0c459d2f6c4) pins the calculation code and inputs. This branch adds navigation and provenance notes.
+
+## Historical comparison (S1)
 
 The November 3, 2026 experiment covers 60 games, 39,944 eligible statement-review pairs, and 1,215 distinct pairs in the returned results.
 
@@ -20,11 +26,11 @@ The context method returned 3 items and no items for 57 of 60 games. Its target 
 
 At equal retrieval depth (top ten fused results), both methods found one target. The extra strict-filter target was at fused rank 16. Keep standard search available when the filter returns nothing. A player report warrants follow-up, not a conclusion that a fix failed.
 
-## Run locally
+## Additional checks
 
-### Recalculate the seven studies
+### Recalculate S1–S7 without rebuilding the passage inventory
 
-Download and extract the full repository. From the root run:
+The command above already includes the saved-record analysis. To run just that analysis from the root:
 
     python3 -B replay/verify.py
 
