@@ -2,7 +2,9 @@
 
 Find player reviews about the specific problems described in game-fix announcements.
 
-**[Recalculate S1–S7](replay/README.md)** · December 12 supplement. This extends the earlier S1-only release.
+**[Rebuild the pipeline](pipeline/README.md)** · [Recalculate S1–S7](replay/README.md)
+
+Start with **python3 -B pipeline/run.py check** (standard library, complete download). Use **build** with the original review files and pinned models to run language screening and retrieval. Hosted judgments and human references remain fixed.
 
 PatchCheck compares keyword retrieval (BM25), semantic retrieval, reciprocal-rank fusion (RRF), and RRF with a context filter. It helps inspect whether reviews describe the same issue and whether that issue is still occurring.
 

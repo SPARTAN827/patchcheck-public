@@ -1,0 +1,8 @@
+{
+  "extract.py": "c4ac1da66ba58f7d6d4068358d9af9f2c1b35a38c2b665f6f47023ae8f62cf16",
+  "gates.csv": "4599db4121b4db2a8f01e86eac0fe2f9ff6a844d2543495e17f909e65c69962b",
+  "inventory.json": "23ea3313afe044e4803add294fbb83a7fa57b124f236f609bf9e97331f143f64",
+  "news-files.csv": "6d8fe315c6ac74a5aec6d4f21778792c95bcda724bd73e55968e412f5463b0d7",
+  "rebuild.py": "ec278f2da1ee4906e50dabec46e7eccccfc56d2d959f4c88731b0c9e87dae843",
+  "spans.csv": "52eab1d6044e60d2855c3d5be226266fe581846ab852f9fe5e843ef5c6026b1e"
+}
