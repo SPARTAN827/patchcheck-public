@@ -2,6 +2,8 @@
 
 Find player reviews about the specific problems described in game-fix announcements.
 
+**[Recalculate S1–S7](replay/README.md)** · December 12 supplement. This extends the earlier S1-only release.
+
 PatchCheck compares keyword retrieval (BM25), semantic retrieval, reciprocal-rank fusion (RRF), and RRF with a context filter. It helps inspect whether reviews describe the same issue and whether that issue is still occurring.
 
 [Pipeline](docs/PIPELINE.md) · [Results](evaluations/2026-11-03/README.md) · [Run the analysis](evaluations/2026-11-03/REPRODUCTION.md)
@@ -14,9 +16,19 @@ The November 3, 2026 experiment covers 60 games, 39,944 eligible statement-revie
 
 The context method returned 3 items and no items for 57 of 60 games. Its target yield exceeded RRF by 0.167 percentage points (paired sign-flip p = 1.0). These sparse results do not establish a performance advantage. The [reference labels](evaluations/2026-11-03/REFERENCE-PROVENANCE.md) support exploratory comparison, not independent validation or claims that a patch fixed an issue.
 
-Next steps are to inspect uncertain and empty-result cases, freeze one justified method change, and evaluate it on separate games with fresh judgments.
+At equal retrieval depth (top ten fused results), both methods found one target. The extra strict-filter target was at fused rank 16. Keep standard search available when the filter returns nothing. A player report warrants follow-up, not a conclusion that a fix failed.
 
 ## Run locally
+
+## Recalculate the seven studies
+
+Download and extract the full repository. From the root run:
+
+    python3 -B replay/verify.py
+
+[Study-by-study instructions and expected results](replay/README.md) · CPython 3.12+, standard library only. The December 12 supplement checks saved records, not an end-to-end model rerun. S6 covers summary arithmetic only. In the reserve games the queue displayed seven reports instead of 20; neither reader identified a supported lead. Fewer cards do not establish time savings or recall.
+
+### Historical S1 only
 
 Python 3.12 or newer; standard library only. From the repository root:
 

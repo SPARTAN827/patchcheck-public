@@ -1,0 +1,146 @@
+{
+  "status": "pass",
+  "scope": "Numeric replay only; not source/semantic re-review, new model execution, or independent-human validation",
+  "reference_status": "Mixed-provenance developmental reference; 306 submitter-reported human reviews then AI re-review, plus 909 carried records",
+  "source_files_verified": 23,
+  "pairs": 1215,
+  "game_queries": 60,
+  "methods": [
+    {
+      "method": "bm25",
+      "queries": 60,
+      "fixed_display_slots": 600,
+      "returned": 600,
+      "submitted_target_yes_ongoing": 2,
+      "submitted_non_target": 515,
+      "unresolved": 83,
+      "same_issue_yes_only": 3,
+      "same_issue_uncertain": 83,
+      "potential_target_experience_compatible": 67,
+      "potential_target_historical_relaxed": 73,
+      "potential_target_all_uncertain_maximum_relaxation": 83,
+      "empty_slots": 0,
+      "full_abstention_queries": 0,
+      "submitted_target_yield_at10": 0.0033333333333333335
+    },
+    {
+      "method": "semantic",
+      "queries": 60,
+      "fixed_display_slots": 600,
+      "returned": 600,
+      "submitted_target_yes_ongoing": 1,
+      "submitted_non_target": 448,
+      "unresolved": 151,
+      "same_issue_yes_only": 1,
+      "same_issue_uncertain": 151,
+      "potential_target_experience_compatible": 136,
+      "potential_target_historical_relaxed": 138,
+      "potential_target_all_uncertain_maximum_relaxation": 151,
+      "empty_slots": 0,
+      "full_abstention_queries": 0,
+      "submitted_target_yield_at10": 0.0016666666666666668
+    },
+    {
+      "method": "rrf",
+      "queries": 60,
+      "fixed_display_slots": 600,
+      "returned": 600,
+      "submitted_target_yes_ongoing": 1,
+      "submitted_non_target": 487,
+      "unresolved": 112,
+      "same_issue_yes_only": 1,
+      "same_issue_uncertain": 112,
+      "potential_target_experience_compatible": 91,
+      "potential_target_historical_relaxed": 94,
+      "potential_target_all_uncertain_maximum_relaxation": 112,
+      "empty_slots": 0,
+      "full_abstention_queries": 0,
+      "submitted_target_yield_at10": 0.0016666666666666668
+    },
+    {
+      "method": "rrf_context",
+      "queries": 60,
+      "fixed_display_slots": 600,
+      "returned": 3,
+      "submitted_target_yes_ongoing": 2,
+      "submitted_non_target": 0,
+      "unresolved": 1,
+      "same_issue_yes_only": 2,
+      "same_issue_uncertain": 1,
+      "potential_target_experience_compatible": 1,
+      "potential_target_historical_relaxed": 1,
+      "potential_target_all_uncertain_maximum_relaxation": 1,
+      "empty_slots": 597,
+      "full_abstention_queries": 57,
+      "submitted_target_yield_at10": 0.0033333333333333335
+    }
+  ],
+  "primary": {
+    "percentage_point_difference": 0.16666666666666669,
+    "p_value": 1.0,
+    "bootstrap_95_percentage_points": [
+      0.0,
+      0.5
+    ],
+    "bootstrap_histogram_matches_original": true,
+    "win_tie_loss": {
+      "context_higher": 1,
+      "tie": 59,
+      "context_lower": 0
+    }
+  },
+  "shared_pair_scenario_bounds": {
+    "experience_compatible": {
+      "count_difference_lower": -90,
+      "count_difference_upper": 2,
+      "fixed_display_slots_per_method": 600,
+      "mean_difference_lower": -0.15,
+      "mean_difference_upper": 0.0033333333333333335,
+      "percentage_point_lower": -15.0,
+      "percentage_point_upper": 0.3333333333333333,
+      "shared_pair_count_cancelled": 1,
+      "not_confidence_interval": true
+    },
+    "historical_relaxed": {
+      "count_difference_lower": -93,
+      "count_difference_upper": 2,
+      "fixed_display_slots_per_method": 600,
+      "mean_difference_lower": -0.155,
+      "mean_difference_upper": 0.0033333333333333335,
+      "percentage_point_lower": -15.5,
+      "percentage_point_upper": 0.3333333333333333,
+      "shared_pair_count_cancelled": 1,
+      "not_confidence_interval": true
+    },
+    "all_uncertain_maximum_relaxation": {
+      "count_difference_lower": -111,
+      "count_difference_upper": 2,
+      "fixed_display_slots_per_method": 600,
+      "mean_difference_lower": -0.185,
+      "mean_difference_upper": 0.0033333333333333335,
+      "percentage_point_lower": -18.5,
+      "percentage_point_upper": 0.3333333333333333,
+      "shared_pair_count_cancelled": 1,
+      "not_confidence_interval": true
+    }
+  },
+  "known_secondhand_sensitivity": [
+    {
+      "method": "bm25",
+      "targets_excluding_known_secondhand": 1
+    },
+    {
+      "method": "semantic",
+      "targets_excluding_known_secondhand": 1
+    },
+    {
+      "method": "rrf",
+      "targets_excluding_known_secondhand": 1
+    },
+    {
+      "method": "rrf_context",
+      "targets_excluding_known_secondhand": 2
+    }
+  ],
+  "warning": "The old function embeds its earlier procedure-unconfirmed status. This adapter reports current provenance separately; numerical equality does not reinstate that historical wording."
+}
