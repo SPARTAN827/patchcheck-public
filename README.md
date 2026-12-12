@@ -30,6 +30,8 @@ Download and extract the full repository. From the root run:
 
 [Study-by-study instructions and expected results](replay/README.md) · CPython 3.12+, standard library only. The December 12 supplement checks saved records, not an end-to-end model rerun. S6 covers summary arithmetic only. In the reserve games the queue displayed seven reports instead of 20; neither reader identified a supported lead. Fewer cards do not establish time savings or recall.
 
+[Additional post hoc checks](replay/README.md#additional-post-hoc-checks) distinguish changes in the prompt from changes in what the tester sees. In the six-game pilot, allowing uncertain ongoing reports displayed the same five cards under either prompt. Both strict rules displayed none.
+
 ### Historical S1 only
 
 Python 3.12 or newer; standard library only. From the repository root:

@@ -47,6 +47,7 @@ def main():
         assert Decimal(str(pair["PatchCheck"])) - Decimal(str(pair["plain"])) == Decimal(delta)
     print("PASS: S6 reported summary arithmetic only.", flush=True)
     run(HERE / "queues.py")
+    run(HERE / "diagnostics.py")
     print("PASS: saved records only. No new retrieval, model calls or human judgments.")
 
 

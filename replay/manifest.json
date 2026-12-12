@@ -1,6 +1,7 @@
 {
   ".gitattributes": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9",
-  "README.md": "56b993085a7caaa47ebedea6c8e431e8705cb59a7e9ef3f09bfbf4e24718a466",
+  "README.md": "c7ad5640765e509e1d39d649fc170cacecbe4a8e7df2e874705a588714c03a59",
+  "diagnostics.py": "84df2689aeab781c44057b27a48ac1c966bcd96e5936ace0296a37055d5d164e",
   "queues.py": "d2989f692aada4db61e0eba551a927f9cacf30174154403d2a79ddfa9f7a7160",
   "recheck.py": "8bcb9be29646656d5fbca7fb27688a8d59c35739d5ab3d017690b704b54fd984",
   "revised-assessor-prompt.txt": "6921f8914a91369f4f93948b1bcc53f8f2085ec92c2e6d4b81ada7061f87ad78",
@@ -18,6 +19,7 @@
   "s2-s5/replay_s2_s5.py": "635480e868dec4ea29cb38eaef403a2e0afb3bc17cee240a7c14e713eec3dcc5",
   "s6.json": "28ded7f9a5decc886521f7b4dc8286a9b5d9457dcec861a7002de63de677754f",
   "s7/cases.csv": "40465b1d268d1eb8139b87fe32ef6cef4739c03bea142558c07103854a871614",
-  "verify.py": "b4f5706af7bd750b7e2578a115c272aee2e4a189dba2925b597992aef504b4ee",
+  "s7/short-window-summary.json": "9938d5b08db1dea5441056504c27e355f653ec6fd9e3fc183949d250d82f9931",
+  "verify.py": "6f34dd4aef32117bb5a6f0b41930c7cbba05caadef2153770c83b6f06eb8383d",
   "window.py": "43a1a356d706abe07bf9d0b91cefece4b96b9889586484cc52a5c707eea2e84e"
 }
