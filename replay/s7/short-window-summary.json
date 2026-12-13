@@ -1,0 +1,7 @@
+{
+  "source": "Author-supplied aggregate for games with last archive record before day 90. The link from dates to anonymized decisions is private; only the subtraction can be replayed.",
+  "games": 2,
+  "pool": {"N": 10},
+  "fused_top_two": {"N": 4},
+  "queue": {}
+}

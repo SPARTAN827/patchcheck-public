@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Machine context predictions; not human reference labels",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["case_id", "query_id", "record_id", "same_specific_issue", "reported_experience", "evidence_quote", "rationale", "required_context_missing"],
+    "properties": {
+      "case_id": {"type": "string", "minLength": 1},
+      "query_id": {"type": "string", "minLength": 1},
+      "record_id": {"type": "string", "minLength": 1},
+      "same_specific_issue": {"enum": ["yes", "no", "uncertain"]},
+      "reported_experience": {"enum": ["ongoing", "improved_or_absent", "historical", "mixed", "unclear", "not_applicable"]},
+      "evidence_quote": {"type": ["string", "null"]},
+      "rationale": {"type": "string", "minLength": 1},
+      "required_context_missing": {"type": ["string", "null"]}
+    }
+  }
+}

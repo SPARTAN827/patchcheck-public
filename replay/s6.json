@@ -1,0 +1,27 @@
+{
+  "search": {
+    "participants": 4,
+    "endpoint": "found relevant review",
+    "reported_median_seconds_saved_vs_manual_steam": 50,
+    "individual_search_times_available": false
+  },
+  "submission": {
+    "participants": 4,
+    "submissions_per_method_per_task": 2,
+    "recording_counts": {
+      "software_log": 2,
+      "facilitator_observed": 6
+    },
+    "median_seconds": {
+      "submit_a_lead": {
+        "plain": 105.3,
+        "PatchCheck": 120.4
+      },
+      "submit_evidence_sufficiency_decision": {
+        "plain": 141.0,
+        "PatchCheck": 125.6
+      }
+    },
+    "independent_handoff_quality_score": null
+  }
+}

@@ -1,4 +1,6 @@
-# Pipeline
+# Historical S1 pipeline
+
+This describes the 60-game comparison. The later two-card queue operates on a different candidate depth. See [study definitions](STUDIES.md), [reconstruction instructions](../pipeline/README.md) and [replay coverage](../replay/README.md).
 
 1. Select a specific, dated fix statement from an official game announcement.
 2. Keep English-screened reviews dated after the announcement through day 90, then remove exact duplicate texts within each query.

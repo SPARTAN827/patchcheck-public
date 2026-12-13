@@ -1,0 +1,5 @@
+# Tested for raw review screening on CPython 3.12 (Linux x86-64).
+fasttext-wheel==0.9.2
+numpy==1.26.4
+pybind11==3.1.0
+setuptools==84.0.0
